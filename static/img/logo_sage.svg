@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g2" x1="0" x2="1">
+      <stop offset="0%" stop-color="#2aa79f"/>
+      <stop offset="100%" stop-color="#7bd5c8"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8,4)">
+    <circle cx="12" cy="12" r="12" fill="url(#g2)"/>
+    <path d="M8 10 L12 18 L16 10" stroke="#053532" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="56" y="30" font-family="Inter, Arial, Helvetica, sans-serif" font-size="20" fill="#0b2a2a" font-weight="700">Sage</text>
+  <text x="56" y="41" font-family="Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#5b6e6c">AI Research Assistant</text>
+</svg>

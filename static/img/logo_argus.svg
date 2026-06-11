@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g3" x1="0" x2="1">
+      <stop offset="0%" stop-color="#3bb59f"/>
+      <stop offset="100%" stop-color="#6fd9c2"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8,4)">
+    <rect x="0" y="0" width="24" height="24" rx="6" fill="url(#g3)"/>
+    <path d="M6 8 L18 8 L12 18 Z" fill="#052e2b" opacity="0.08"/>
+  </g>
+  <text x="56" y="30" font-family="Inter, Arial, Helvetica, sans-serif" font-size="20" fill="#0b2a2a" font-weight="700">Argus</text>
+  <text x="56" y="41" font-family="Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#5b6e6c">AI Research Assistant</text>
+</svg>

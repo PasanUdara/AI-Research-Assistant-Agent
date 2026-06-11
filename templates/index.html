@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>AI Research Assistant</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container" style="display:flex;align-items:center;gap:16px;justify-content:space-between;">
+            <div style="display:flex;align-items:center;gap:16px;">
+                <img src="/static/img/logo_astra.svg" alt="Astra logo" style="height:44px;width:auto;display:block" />
+                <div>
+                    <h1 class="brand">Astra</h1>
+                    <p class="tagline">Fast, clear research summaries and downloadable reports</p>
+                </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px">
+                <button id="theme-toggle" class="theme-toggle" aria-pressed="false" title="Toggle theme">
+                    <span class="icon" id="theme-icon">🌙</span>
+                    <span id="theme-label">Dark</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="query">
+            <form action="/ask" method="POST" class="query-form" aria-label="Ask a question">
+                <label for="question" class="visually-hidden">Question</label>
+                <input id="question" name="question" type="text" placeholder="Ask anything about research, papers, or data..." required>
+                <button type="submit" class="btn primary">Ask</button>
+            </form>
+        </section>
+
+        {% if answer %}
+        <section class="result">
+            <h2>Answer</h2>
+            <article class="card report">
+                <pre class="answer">{{ answer }}</pre>
+                <div class="card-actions">
+                    <a href="/download_pdf" class="btn secondary">Download PDF Report</a>
+                </div>
+            </article>
+        </section>
+        {% endif %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">Made with care — designed for comfortable reading.</div>
+    </footer>
+</body>
+
+<script src="/static/js/theme.js"></script>
+
+</html>
+</body>
+
+</html>

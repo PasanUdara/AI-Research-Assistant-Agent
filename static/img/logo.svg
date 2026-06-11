@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#2aa79f"/>
+      <stop offset="100%" stop-color="#56c3b6"/>
+    </linearGradient>
+  </defs>
+  <!-- gem mark -->
+  <g transform="translate(8,4)">
+    <path d="M12 0 L24 10 L18 24 L6 24 L0 10 Z" fill="url(#g1)" stroke="#0d6b63" stroke-opacity="0.12"/>
+    <path d="M12 0 L24 10 L18 24 L6 24 L0 10 Z" fill-opacity="0.06"/>
+  </g>
+  <!-- wordmark -->
+  <text x="56" y="30" font-family="Inter, Arial, Helvetica, sans-serif" font-size="20" fill="#0b2a2a" font-weight="700">Astra</text>
+  <text x="56" y="41" font-family="Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#5b6e6c">AI Research Assistant</text>
+</svg>
